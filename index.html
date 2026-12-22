@@ -1,8 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080e1c">
 <title>ASTRO — Платформа заданий</title>
 <style>
 *{box-sizing:border-box}
@@ -10,42 +12,162 @@ body{
 margin:0;
 font-family:Arial,sans-serif;
 background:#080e1c;
-color:white;
-text-align:center;
+color:#fff;
 }
-header{padding:30px 15px}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px 7%;
+border-bottom:1px solid #202b40;
+}
 .logo{
-font-size:38px;
-font-weight:bold;
-color:#20d6c1;
+font-size:27px;
+font-weight:900;
 letter-spacing:5px;
+color:#20d6c1;
 }
-main{padding:70px 20px}
-h1{font-size:38px}
-p{color:#aab5c9;font-size:18px;line-height:1.6}
-a{
+nav a{
+color:#c3ccda;
+text-decoration:none;
+margin-left:20px;
+font-size:14px;
+}
+.hero{
+min-height:570px;
+padding:90px 20px 70px;
+text-align:center;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+.tag{
+color:#20d6c1;
+border:1px solid #176d70;
+padding:9px 18px;
+border-radius:30px;
+font-size:13px;
+}
+h1{
+font-size:48px;
+line-height:1.15;
+max-width:700px;
+margin:28px 0 18px;
+}
+p{
+color:#aab5c9;
+font-size:18px;
+line-height:1.7;
+max-width:600px;
+}
+.button{
 display:inline-block;
 margin-top:25px;
-padding:16px 30px;
-border-radius:12px;
-background:#16bfae;
+padding:17px 32px;
+background:#20cbb8;
 color:#07121d;
-text-decoration:none;
 font-weight:bold;
+text-decoration:none;
+border-radius:12px;
 }
-footer{padding:30px;color:#77849b}
+section{
+padding:55px 7%;
+text-align:center;
+}
+h2{font-size:30px}
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:18px;
+margin-top:35px;
+}
+.card{
+background:#111c30;
+border:1px solid #26334b;
+border-radius:17px;
+padding:28px 20px;
+}
+.card .icon{font-size:32px}
+.card h3{margin:15px 0 8px}
+.card p{font-size:15px}
+footer{
+padding:30px 15px;
+text-align:center;
+color:#77849b;
+border-top:1px solid #202b40;
+font-size:13px;
+}
+@media(max-width:650px){
+nav{display:none}
+h1{font-size:37px}
+.cards{grid-template-columns:1fr}
+.hero{min-height:540px}
+}
 </style>
 </head>
 <body>
+
 <header>
 <div class="logo">ASTRO</div>
+<nav>
+<a href="#about">О платформе</a>
+<a href="#features">Возможности</a>
+</nav>
 </header>
+
 <main>
+<div class="hero">
+<div class="tag">НОВОЕ ПОКОЛЕНИЕ ЗАДАНИЙ</div>
 <h1>Добро пожаловать в ASTRO</h1>
-<p>Платформа заданий и возможностей.</p>
-<p>Выполняй доступные задания, следи за своим прогрессом и открывай новые возможности.</p>
-<a href="https://t.me/earnings520052bot">Открыть Telegram-бота</a>
+<p>
+Открывай новые возможности, выполняй доступные задания
+и следи за своим прогрессом в одном месте.
+</p>
+<a class="button" href="https://t.me/earnings520052bot">
+Открыть Telegram-бота →
+</a>
+</div>
+
+<section id="about">
+<h2>Твой путь начинается здесь</h2>
+<p>ASTRO — платформа, которая объединяет задания,
+активность и удобный доступ к возможностям.</p>
+</section>
+
+<section id="features">
+<h2>Возможности ASTRO</h2>
+<div class="cards">
+<div class="card">
+<div class="icon">🎯</div>
+<h3>Задания</h3>
+<p>Просматривай доступные задания и узнавай условия их выполнения.</p>
+</div>
+<div class="card">
+<div class="icon">💰</div>
+<h3>Баланс</h3>
+<p>Следи за начислениями после подтверждения выполненных заданий.</p>
+</div>
+<div class="card">
+<div class="icon">👥</div>
+<h3>Приглашения</h3>
+<p>Приглашай друзей и следи за развитием своего профиля.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Готов начать?</h2>
+<p>Переходи в Telegram и знакомься с ASTRO.</p>
+<a class="button" href="https://t.me/earnings520052bot">
+Перейти в ASTRO →
+</a>
+</section>
 </main>
-<footer>© 2026 ASTRO. Все права защищены.</footer>
+
+<footer>
+© 2026 ASTRO. Все права защищены.
+</footer>
+
 </body>
 </html>
